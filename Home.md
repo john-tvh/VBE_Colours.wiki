@@ -4,3 +4,5 @@ The latest version of VBE_Colours is 1.0.0.0 - click to download
 
 See the Read Me file
 
+[Read Me](https://github.com/john-tvh/VBE_Colours)
+
